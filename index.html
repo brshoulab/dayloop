@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101116">
-<meta name="description" content="Dayloop — тихое напоминание о сне и воде для macOS. Настрой свой ритм дня.">
-<title>Dayloop — сон и продуктивность</title>
+<meta name="description" content="сли — тихое напоминание о сне и воде для macOS. Настрой свой ритм дня.">
+<title>сли — сон и продуктивность</title>
 <link rel="preload" href="Onest.ttf" as="font" type="font/ttf" crossorigin>
 <style>
 @font-face{font-family:Onest;src:url('Onest.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
@@ -27,7 +27,7 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<header><a href="#top" class="wordmark" aria-label="Dayloop — в начало">dayloop.</a><a href="#download" class="navlink">Скачать для Mac</a></header>
+<header><a href="#top" class="wordmark" aria-label="сли — в начало">сли.</a><a href="#download" class="navlink">Скачать для Mac</a></header>
 <main id="top">
 <section class="section hero" aria-labelledby="hero">
 <div class="inner reveal"><h1 id="hero">Сон залог твоей <span>продуктивности</span></h1><p class="lead">Восстановление — часть твоего дня. Не оставляй сон на то время, которое случайно останется.</p></div>
@@ -53,24 +53,24 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 </div></div>
 </section>
 <section class="section download" id="download">
-<div class="inner"><div class="reveal"><h2>Пусть день заканчивается вовремя.</h2><p class="sub">Dayloop — небольшой нативный виджет для Mac. Он показывает остаток времени бодрствования и напоминает о воде, не требуя аккаунта или подсчёта баллов.</p>
-<div class="preview" aria-label="Пример дневного режима Dayloop"><div class="top"><span>Вторник</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg></div><div><div class="label">Осталось<br>бодрствовать</div><div class="clock">08 <small>ч</small> 42 <small>м</small></div><div class="when" id="previewBed">Сон в 23:00</div></div><div class="water"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"/></svg> Вода через 30 мин</div></div>
+<div class="inner"><div class="reveal"><h2>Пусть день заканчивается вовремя.</h2><p class="sub">сли — небольшой нативный виджет для Mac. Он показывает остаток времени бодрствования и напоминает о воде, не требуя аккаунта или подсчёта баллов.</p>
+<div class="preview" aria-label="Пример дневного режима сли"><div class="top"><span>Вторник</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg></div><div><div class="label">Осталось<br>бодрствовать</div><div class="clock">08 <small>ч</small> 42 <small>м</small></div><div class="when" id="previewBed">Сон в 23:00</div></div><div class="water"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"/></svg> Вода через 30 мин</div></div>
 </div>
 <form class="reveal delay" id="settings" onsubmit="return false"><h3>Настрой свой режим</h3><div class="form-grid"><div class="field"><label for="wake">Подъём</label><select id="wake" name="wake"></select></div><div class="field"><label for="bed">Сон</label><select id="bed" name="bed"></select></div></div>
 <div class="field"><label for="water">Напоминание о воде</label><select id="water" name="water"></select></div><div class="duration"><span>Запланированное время сна</span><strong id="duration" aria-live="polite">8 ч</strong></div><p id="warning" class="warning" hidden></p>
-<a class="cta primary" id="downloadApp" href="Dayloop.pkg" download="Dayloop.pkg">Скачать для macOS</a>
-<a class="cta secondary" id="apply" href="dayloop://configure?wake=420&amp;bed=1380&amp;water=60">Передать настройки в Dayloop</a>
-<p class="fine">Установщик помещает Dayloop в «Программы». Открой приложение, затем передай настройки. Их можно изменить в любой момент. macOS 14+ · Apple Silicon · 2.2 · 1,5 МБ. Установщик пока не подписан Developer ID и не нотариализован Apple. <a href="Dayloop.zip" download="Dayloop.zip">Скачать ZIP вместо установщика</a>.</p></form></div>
+<a class="cta primary" id="downloadApp" href="Dayloop.pkg" download="Sli.pkg">Скачать для macOS</a>
+<a class="cta secondary" id="apply" href="sli://configure?wake=420&amp;bed=1380&amp;water=60">Передать настройки в сли</a>
+<p class="fine">Установщик помещает сли в «Программы». Открой приложение, затем передай настройки. Их можно изменить в любой момент. macOS 14+ · Apple Silicon · 2.3 · 1,9 МБ. Установщик пока не подписан Developer ID и не нотариализован Apple. <a href="Dayloop.zip" download="Sli.zip">Скачать ZIP вместо установщика</a>.</p></form></div>
 </section>
 <section class="section author" id="why">
 <div class="inner"><h2 class="reveal">Почему это существует?</h2>
 <div class="letter reveal delay">
 <p>У меня нет бессонницы. Я просто постоянно откладываю сон на потом. Мне всё время кажется, что в сутках слишком мало часов — хочется успеть ещё немного.</p>
 <p>Но попытка выжать из дня больше времени постепенно разрушает меня. <strong>Наутро хочется чувствовать себя живым, а не разбитым.</strong></p>
-<p>Dayloop я сделал в первую очередь для себя. И для тех, кому иногда гораздо полезнее и безопаснее вовремя остановиться и дать себе отдохнуть. Не ради очередного показателя продуктивности, а ради себя.</p>
+<p>сли я сделал в первую очередь для себя. И для тех, кому иногда гораздо полезнее и безопаснее вовремя остановиться и дать себе отдохнуть. Не ради очередного показателя продуктивности, а ради себя.</p>
 <div class="signature"><a href="https://github.com/brshoulab" target="_blank" rel="noopener noreferrer">BRSH · GitHub</a></div>
 </div></div></section>
-</main><footer><span class="wordmark" style="font-size:20px">dayloop.</span><span>SwiftUI · Onest / SIL OFL 1.1</span><a href="https://github.com/brshoulab/dayloop" target="_blank" rel="noopener noreferrer">Dayloop на GitHub</a><a href="Onest-OFL.txt">Лицензия шрифта</a></footer>
+</main><footer><span class="wordmark" style="font-size:20px">сли.</span><span>SwiftUI · Onest / SIL OFL 1.1</span><a href="https://github.com/brshoulab/dayloop" target="_blank" rel="noopener noreferrer">сли на GitHub</a><a href="Onest-OFL.txt">Лицензия шрифта</a></footer>
 <script>
 const wake=document.querySelector('#wake'),bed=document.querySelector('#bed'),water=document.querySelector('#water');const duration=document.querySelector('#duration'),warning=document.querySelector('#warning'),apply=document.querySelector('#apply'),previewBed=document.querySelector('#previewBed');
 const clock=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
@@ -78,7 +78,7 @@ for(let i=0;i<1440;i+=15){for(const select of [wake,bed])select.add(new Option(c
 for(let i=15;i<=180;i+=15)water.add(new Option(i+' мин',i));
 wake.value='420';bed.value='1380';water.value='60';
 try{const saved=JSON.parse(localStorage.getItem('dayloopSettings')||'null');if(saved){for(const [el,k] of [[wake,'wake'],[bed,'bed'],[water,'water']]){if([...el.options].some(o=>o.value===String(saved[k])))el.value=String(saved[k]);}}}catch{}
-function update(){const w=Number(wake.value),b=Number(bed.value),v=Number(water.value);const m=(w-b+1440)%1440;duration.textContent=m?Math.floor(m/60)+' ч'+(m%60?' '+m%60+' м':''):'—';previewBed.textContent='Сон в '+clock(b);warning.hidden=m>=420;warning.textContent=!m?'Время сна и подъёма должно отличаться.':'Для взрослых 18–60 лет рекомендуют не менее 7 часов сна. Лучше предусмотреть достаточно времени.';apply.href='dayloop://configure?wake='+w+'&bed='+b+'&water='+v;apply.setAttribute('aria-disabled',String(m===0));try{localStorage.setItem('dayloopSettings',JSON.stringify({wake:w,bed:b,water:v}))}catch{}}
+function update(){const w=Number(wake.value),b=Number(bed.value),v=Number(water.value);const m=(w-b+1440)%1440;duration.textContent=m?Math.floor(m/60)+' ч'+(m%60?' '+m%60+' м':''):'—';previewBed.textContent='Сон в '+clock(b);warning.hidden=m>=420;warning.textContent=!m?'Время сна и подъёма должно отличаться.':'Для взрослых 18–60 лет рекомендуют не менее 7 часов сна. Лучше предусмотреть достаточно времени.';apply.href='sli://configure?wake='+w+'&bed='+b+'&water='+v;apply.setAttribute('aria-disabled',String(m===0));try{localStorage.setItem('dayloopSettings',JSON.stringify({wake:w,bed:b,water:v}))}catch{}}
 for(const el of [wake,bed,water])el.addEventListener('change',update);update();apply.addEventListener('click',e=>{if(apply.getAttribute('aria-disabled')==='true')e.preventDefault()});
 if('IntersectionObserver'in window){const observer=new IntersectionObserver(items=>{for(const entry of items)if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}},{threshold:0,rootMargin:"0px 0px 6% 0px"});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
 </script>
