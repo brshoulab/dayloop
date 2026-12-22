@@ -24,6 +24,25 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 .author{min-height:calc(100svh - 76px);padding-top:100px;padding-bottom:48px;background:transparent}.author .inner{max-width:var(--max);display:grid;grid-template-columns:0.87fr 1.13fr;gap:8vw;align-items:start}.author h2{font-size:clamp(2.9rem,6.6vw,6.7rem);font-weight:690;letter-spacing:-.05em;line-height:1.04;margin:0}.author .letter{max-width:640px;border-top:1px solid var(--border);padding-top:26px}.author p{font-size:clamp(17px,1.55vw,20px);line-height:1.55;color:var(--muted);margin:0 0 20px}.author p strong{color:var(--fg);font-weight:580}.author .signature{display:flex;align-items:center;gap:14px;margin-top:25px;font-size:15px;color:var(--accent);font-weight:600}.author .signature a{text-decoration:none;border-bottom:1px solid var(--border);padding:4px 0}.author .signature a:hover{color:var(--fg)}@media(max-width:850px){.author .inner{grid-template-columns:1fr;gap:32px}.author{min-height:auto}}@media(min-width:1000px){.hero .inner{transform:translateY(-16px)}}@media(max-width:850px){.section{padding-top:96px;padding-bottom:72px;min-height:auto}.hero,.quote{min-height:100svh}.article .inner,.download .inner{grid-template-columns:1fr;gap:40px}.cards{grid-template-columns:1fr}.benefit{min-height:220px}.download form{max-width:520px}.download .preview{margin-top:24px}.hero h1{font-size:clamp(3rem,10vw,6rem)}.section-title{margin-bottom:26px}.article .inner{gap:20px}.scroll-cue{bottom:24px}.hero .lead{margin-top:24px}}@media(max-width:390px){.hero h1{font-size:2.8rem;letter-spacing:-.06em}.form-grid{grid-template-columns:1fr}.benefit,form{padding:22px}footer{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
 .platform-downloads{display:grid;gap:10px}.platform-downloads small{font-size:11px;font-weight:650;vertical-align:middle;margin-left:4px;padding:3px 6px;border:1px solid currentColor;border-radius:5px}
+
+.download .inner{align-items:center}
+.download-intro .sub{margin:0 0 24px}
+.download-panel{min-width:0}
+.download-panel form{margin-top:22px}
+.platform-note{font-size:13px;line-height:1.55;color:var(--muted);margin:12px 0 0}
+.preview-stage{width:300px;height:300px;display:grid;place-items:center;max-width:100%}
+.download .preview{margin:0;transform-origin:center;transform:scale(var(--preview-scale,1.12));will-change:transform}
+@media(max-width:850px){
+.download{padding-top:88px;padding-bottom:72px}
+.download .inner{gap:20px;align-items:start}
+.download-intro h2{font-size:clamp(2rem,6.6vw,3rem);margin-bottom:14px;max-width:520px}
+.download-intro .sub{font-size:15px;line-height:1.5;margin:0 0 14px}
+.preview-stage{width:100%;height:218px}
+.download .preview{margin:0;transform:scale(var(--preview-scale,.84))}
+.download-panel{max-width:520px}
+.download-panel form{margin-top:20px}
+}
+@media(prefers-reduced-motion:reduce){.download .preview{transform:none;will-change:auto}.preview-stage{height:248px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -31,11 +50,22 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 <header><a href="#top" class="wordmark" aria-label="сли — в начало">сли.</a><a href="#download" class="navlink">Скачать</a></header>
 <main id="top">
 <section class="section hero" aria-labelledby="hero">
-<div class="inner reveal"><h1 id="hero">Сон залог твоей <span>продуктивности</span></h1><p class="lead">Восстановление — часть твоего дня. Не оставляй сон на то время, которое случайно останется.</p></div>
-<a class="scroll-cue" href="#investment">Листай вниз</a>
+<div class="inner reveal"><h1 id="hero">Сон — залог твоей <span>продуктивности</span></h1><p class="lead">Восстановление — часть твоего дня. Не оставляй сон на то время, которое случайно останется.</p></div>
+<a class="scroll-cue" href="#download">Листай вниз</a>
+</section>
+<section class="section download" id="download">
+<div class="inner"><div class="reveal download-intro"><h2>Пусть день заканчивается вовремя.</h2><p class="sub">сли — небольшой нативный виджет для macOS и Windows. Он показывает остаток времени бодрствования и напоминает о воде, не требуя аккаунта или подсчёта баллов.</p>
+<div class="preview-stage"><div class="preview" aria-label="Пример дневного режима сли"><div class="top"><span>Вторник</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg></div><div><div class="label">Осталось<br>бодрствовать</div><div class="clock">08 <small>ч</small> 42 <small>м</small></div><div class="when" id="previewBed">Сон в 23:00</div></div><div class="water"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"/></svg> Вода через 30 мин</div></div></div>
+</div>
+<div class="download-panel reveal delay"><div class="platform-downloads"><a class="cta primary" id="downloadApp" href="Dayloop.pkg" download="Sli.pkg">Скачать для macOS</a>
+<a class="cta primary" id="downloadWindows" href="https://github.com/brshoulab/dayloop/releases/download/windows-v0.1-alpha/Sli-Windows-0.1-UNTESTED-x64.zip">Скачать для Windows <small>Alpha</small></a></div><p class="platform-note">macOS 2.4 · Windows 0.1 Alpha (x64). Windows-сборка ещё не тестировалась.</p>
+<form id="settings" onsubmit="return false"><h3>Настрой свой режим</h3><div class="form-grid"><div class="field"><label for="wake">Подъём</label><select id="wake" name="wake"></select></div><div class="field"><label for="bed">Сон</label><select id="bed" name="bed"></select></div></div>
+<div class="field"><label for="water">Напоминание о воде</label><select id="water" name="water"></select></div><div class="duration"><span>Запланированное время сна</span><strong id="duration" aria-live="polite">8 ч</strong></div><p id="warning" class="warning" hidden></p>
+<a class="cta secondary" id="apply" href="sli://configure?wake=420&amp;bed=1380&amp;water=60">Передать настройки в сли (macOS)</a>
+<p class="fine">Установщик помещает сли в «Программы». Открой приложение, затем передай настройки. Их можно изменить в любой момент. Размер 156–248 pt, автозапуск настраивается в виджете. macOS 14+ · Apple Silicon · 2.4 · 1,9 МБ. Установщик пока не подписан Developer ID и не нотариализован Apple. <a href="Dayloop.zip" download="Sli.zip">Скачать ZIP вместо установщика</a>.</p><p class="fine"><strong>Windows 10/11 · 0.1 Alpha (x64) · 184 КБ</strong><br>Экспериментальная сборка: скомпилирована, но не тестировалась на Windows. Портативный ZIP, EXE не подписан. Передача настроек с сайта пока только для macOS. <a href="Sli-Windows-source.zip" download>Исходники</a>.</p></form></div></div>
 </section>
 <section class="section quote" id="investment">
-<div class="inner"><h2 class="reveal">Сон это твоя личная <em>инвестиция</em> в собственный успех</h2><p class="reveal delay">Ты не теряешь время, когда отдыхаешь. Хороший сон помогает сохранять ясность ума и возвращать силы для следующего дня.</p></div>
+<div class="inner"><h2 class="reveal">Сон — это твоя личная <em>инвестиция</em> в собственный успех</h2><p class="reveal delay">Ты не теряешь время, когда отдыхаешь. Хороший сон помогает сохранять ясность ума и возвращать силы для следующего дня.</p></div>
 </section>
 <section class="section benefits" id="benefits">
 <div class="inner"><h2 class="section-title reveal">Что меняется,<br>когда ты высыпаешься?</h2>
@@ -53,17 +83,7 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 <p class="source">Рекомендации и дневник сна: <a href="https://www.cdc.gov/sleep/about/index.html" target="_blank" rel="noopener noreferrer">CDC — About Sleep</a></p>
 </div></div>
 </section>
-<section class="section download" id="download">
-<div class="inner"><div class="reveal"><h2>Пусть день заканчивается вовремя.</h2><p class="sub">сли — небольшой нативный виджет для macOS и Windows. Он показывает остаток времени бодрствования и напоминает о воде, не требуя аккаунта или подсчёта баллов.</p>
-<div class="preview" aria-label="Пример дневного режима сли"><div class="top"><span>Вторник</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg></div><div><div class="label">Осталось<br>бодрствовать</div><div class="clock">08 <small>ч</small> 42 <small>м</small></div><div class="when" id="previewBed">Сон в 23:00</div></div><div class="water"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"/></svg> Вода через 30 мин</div></div>
-</div>
-<form class="reveal delay" id="settings" onsubmit="return false"><h3>Настрой свой режим</h3><div class="form-grid"><div class="field"><label for="wake">Подъём</label><select id="wake" name="wake"></select></div><div class="field"><label for="bed">Сон</label><select id="bed" name="bed"></select></div></div>
-<div class="field"><label for="water">Напоминание о воде</label><select id="water" name="water"></select></div><div class="duration"><span>Запланированное время сна</span><strong id="duration" aria-live="polite">8 ч</strong></div><p id="warning" class="warning" hidden></p>
-<div class="platform-downloads"><a class="cta primary" id="downloadApp" href="Dayloop.pkg" download="Sli.pkg">Скачать для macOS</a>
-<a class="cta primary" id="downloadWindows" href="https://github.com/brshoulab/dayloop/releases/download/windows-v0.1-alpha/Sli-Windows-0.1-UNTESTED-x64.zip">Скачать для Windows <small>Alpha</small></a></div>
-<a class="cta secondary" id="apply" href="sli://configure?wake=420&amp;bed=1380&amp;water=60">Передать настройки в сли (macOS)</a>
-<p class="fine">Установщик помещает сли в «Программы». Открой приложение, затем передай настройки. Их можно изменить в любой момент. Размер 156–248 pt, автозапуск настраивается в виджете. macOS 14+ · Apple Silicon · 2.4 · 1,9 МБ. Установщик пока не подписан Developer ID и не нотариализован Apple. <a href="Dayloop.zip" download="Sli.zip">Скачать ZIP вместо установщика</a>.</p><p class="fine"><strong>Windows 10/11 · 0.1 Alpha (x64) · 184 КБ</strong><br>Экспериментальная сборка: скомпилирована, но не тестировалась на Windows. Портативный ZIP, EXE не подписан. Передача настроек с сайта пока только для macOS. <a href="Sli-Windows-source.zip" download>Исходники</a>.</p></form></div>
-</section>
+
 <section class="section author" id="why">
 <div class="inner"><h2 class="reveal">Почему это существует?</h2>
 <div class="letter reveal delay">
@@ -83,5 +103,12 @@ try{const saved=JSON.parse(localStorage.getItem('dayloopSettings')||'null');if(s
 function update(){const w=Number(wake.value),b=Number(bed.value),v=Number(water.value);const m=(w-b+1440)%1440;duration.textContent=m?Math.floor(m/60)+' ч'+(m%60?' '+m%60+' м':''):'—';previewBed.textContent='Сон в '+clock(b);warning.hidden=m>=420;warning.textContent=!m?'Время сна и подъёма должно отличаться.':'Для взрослых 18–60 лет рекомендуют не менее 7 часов сна. Лучше предусмотреть достаточно времени.';apply.href='sli://configure?wake='+w+'&bed='+b+'&water='+v;apply.setAttribute('aria-disabled',String(m===0));try{localStorage.setItem('dayloopSettings',JSON.stringify({wake:w,bed:b,water:v}))}catch{}}
 for(const el of [wake,bed,water])el.addEventListener('change',update);update();apply.addEventListener('click',e=>{if(apply.getAttribute('aria-disabled')==='true')e.preventDefault()});
 if('IntersectionObserver'in window){const observer=new IntersectionObserver(items=>{for(const entry of items)if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}},{threshold:0,rootMargin:"0px 0px 6% 0px"});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
+// Scale the actual widget in place as the second section enters the viewport.
+const downloadSection=document.getElementById('download'),widgetPreview=downloadSection.querySelector('.preview'),previewStage=downloadSection.querySelector('.preview-stage');
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)'),narrowViewport=matchMedia('(max-width: 850px)');
+let previewFrame=0;
+function renderPreview(){previewFrame=0;if(reducedMotion.matches){widgetPreview.style.removeProperty('--preview-scale');return;}const vh=window.innerHeight;const top=previewStage.getBoundingClientRect().top;const p=Math.max(0,Math.min(1,(vh-top)/(vh*.68)));const smooth=p*p*(3-2*p);const max=narrowViewport.matches ? .84 : 1.12;widgetPreview.style.setProperty('--preview-scale',String(.48+(max-.48)*smooth));}
+function queuePreview(){if(!previewFrame)previewFrame=requestAnimationFrame(renderPreview)}
+window.addEventListener('scroll',queuePreview,{passive:true});window.addEventListener('resize',queuePreview,{passive:true});reducedMotion.addEventListener('change',queuePreview);renderPreview();
 </script>
 </body></html>
