@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <head>
+<link rel="icon" type="image/png" href="Dayloop.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101116">
@@ -57,9 +58,9 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 </div>
 <form class="reveal delay" id="settings" onsubmit="return false"><h3>Настрой свой режим</h3><div class="form-grid"><div class="field"><label for="wake">Подъём</label><select id="wake" name="wake"></select></div><div class="field"><label for="bed">Сон</label><select id="bed" name="bed"></select></div></div>
 <div class="field"><label for="water">Напоминание о воде</label><select id="water" name="water"></select></div><div class="duration"><span>Запланированное время сна</span><strong id="duration" aria-live="polite">8 ч</strong></div><p id="warning" class="warning" hidden></p>
-<a class="cta primary" id="downloadApp" href="Dayloop.zip" download="Dayloop.zip">Скачать для macOS</a>
+<a class="cta primary" id="downloadApp" href="Dayloop.pkg" download="Dayloop.pkg">Скачать для macOS</a>
 <a class="cta secondary" id="apply" href="dayloop://configure?wake=420&amp;bed=1380&amp;water=60">Передать настройки в Dayloop</a>
-<p class="fine">Сначала распакуй и открой приложение, затем передай настройки. macOS 14+ · Apple Silicon · 2.1. Для уведомлений нужно разрешение системы. Тестовая сборка не нотариализована Apple.</p></form></div>
+<p class="fine">Установщик помещает Dayloop в «Программы». Открой приложение, затем передай настройки. Их можно изменить в любой момент. macOS 14+ · Apple Silicon · 2.2 · 1,5 МБ. Установщик пока не подписан Developer ID и не нотариализован Apple. <a href="Dayloop.zip" download="Dayloop.zip">Скачать ZIP вместо установщика</a>.</p></form></div>
 </section>
 <section class="section author" id="why">
 <div class="inner"><h2 class="reveal">Почему это существует?</h2>
