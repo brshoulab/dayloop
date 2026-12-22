@@ -6,9 +6,11 @@
 
 **[Открыть сайт](https://brshoulab.github.io/dayloop/)** · **[Скачать установщик сли 2.4](https://brshoulab.github.io/dayloop/Dayloop.pkg)** · [ZIP](https://brshoulab.github.io/dayloop/Dayloop.zip)
 
-## Windows — экспериментальная 0.1
+## Windows — 0.1 Alpha (x64)
 
-**Внимание: Windows-прототип не тестировался в реальной системе.** Пока это исходный код на C++ / Win32, а не установщик. Возможны ошибки, в том числе в уведомлениях, масштабировании и поведении окон. Настройки расписания через интерфейс и импорт с сайта ещё не реализованы.
+**Внимание: Windows-прототип не тестировался в реальной системе.** Портативное приложение на C++ / Win32 скомпилировано, но не запускалось на Windows. EXE не подписан; это не установщик. Возможны ошибки, в том числе в уведомлениях, масштабировании и поведении окон. Настройки расписания через интерфейс и импорт с сайта ещё не реализованы.
+
+**[Скачать Windows 0.1 Alpha (ZIP)](https://github.com/brshoulab/dayloop/releases/download/windows-v0.1-alpha/Sli-Windows-0.1-UNTESTED-x64.zip)** · [Описание prerelease](https://github.com/brshoulab/dayloop/releases/tag/windows-v0.1-alpha)
 
 [Скачать исходный код Windows 0.1 (ZIP)](https://brshoulab.github.io/dayloop/Sli-Windows-source.zip) — инструкции по сборке внутри архива. Стабильная версия macOS 2.4 остаётся доступна отдельно.
 
