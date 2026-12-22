@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101116">
-<meta name="description" content="сли — тихое напоминание о сне и воде для macOS. Настрой свой ритм дня.">
+<meta name="description" content="сли — тихое напоминание о сне и воде для macOS и Windows. Настрой свой ритм дня.">
 <title>сли — сон и продуктивность</title>
 <link rel="preload" href="Onest.ttf" as="font" type="font/ttf" crossorigin>
 <style>
@@ -23,11 +23,12 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .72s cubic-bezier(.15,.55,.2,1),transform .72s cubic-bezier(.15,.55,.2,1)}.js .reveal.visible{opacity:1;transform:translateY(0)}.js .delay{transition-delay:.07s}
 .author{min-height:calc(100svh - 76px);padding-top:100px;padding-bottom:48px;background:transparent}.author .inner{max-width:var(--max);display:grid;grid-template-columns:0.87fr 1.13fr;gap:8vw;align-items:start}.author h2{font-size:clamp(2.9rem,6.6vw,6.7rem);font-weight:690;letter-spacing:-.05em;line-height:1.04;margin:0}.author .letter{max-width:640px;border-top:1px solid var(--border);padding-top:26px}.author p{font-size:clamp(17px,1.55vw,20px);line-height:1.55;color:var(--muted);margin:0 0 20px}.author p strong{color:var(--fg);font-weight:580}.author .signature{display:flex;align-items:center;gap:14px;margin-top:25px;font-size:15px;color:var(--accent);font-weight:600}.author .signature a{text-decoration:none;border-bottom:1px solid var(--border);padding:4px 0}.author .signature a:hover{color:var(--fg)}@media(max-width:850px){.author .inner{grid-template-columns:1fr;gap:32px}.author{min-height:auto}}@media(min-width:1000px){.hero .inner{transform:translateY(-16px)}}@media(max-width:850px){.section{padding-top:96px;padding-bottom:72px;min-height:auto}.hero,.quote{min-height:100svh}.article .inner,.download .inner{grid-template-columns:1fr;gap:40px}.cards{grid-template-columns:1fr}.benefit{min-height:220px}.download form{max-width:520px}.download .preview{margin-top:24px}.hero h1{font-size:clamp(3rem,10vw,6rem)}.section-title{margin-bottom:26px}.article .inner{gap:20px}.scroll-cue{bottom:24px}.hero .lead{margin-top:24px}}@media(max-width:390px){.hero h1{font-size:2.8rem;letter-spacing:-.06em}.form-grid{grid-template-columns:1fr}.benefit,form{padding:22px}footer{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+.platform-downloads{display:grid;gap:10px}.platform-downloads small{font-size:11px;font-weight:650;vertical-align:middle;margin-left:4px;padding:3px 6px;border:1px solid currentColor;border-radius:5px}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<header><a href="#top" class="wordmark" aria-label="сли — в начало">сли.</a><a href="#download" class="navlink">Скачать для Mac</a></header>
+<header><a href="#top" class="wordmark" aria-label="сли — в начало">сли.</a><a href="#download" class="navlink">Скачать</a></header>
 <main id="top">
 <section class="section hero" aria-labelledby="hero">
 <div class="inner reveal"><h1 id="hero">Сон залог твоей <span>продуктивности</span></h1><p class="lead">Восстановление — часть твоего дня. Не оставляй сон на то время, которое случайно останется.</p></div>
@@ -53,14 +54,15 @@ form{padding:28px;border:1px solid var(--border);border-radius:24px;background:#
 </div></div>
 </section>
 <section class="section download" id="download">
-<div class="inner"><div class="reveal"><h2>Пусть день заканчивается вовремя.</h2><p class="sub">сли — небольшой нативный виджет для Mac. Он показывает остаток времени бодрствования и напоминает о воде, не требуя аккаунта или подсчёта баллов.</p>
+<div class="inner"><div class="reveal"><h2>Пусть день заканчивается вовремя.</h2><p class="sub">сли — небольшой нативный виджет для macOS и Windows. Он показывает остаток времени бодрствования и напоминает о воде, не требуя аккаунта или подсчёта баллов.</p>
 <div class="preview" aria-label="Пример дневного режима сли"><div class="top"><span>Вторник</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg></div><div><div class="label">Осталось<br>бодрствовать</div><div class="clock">08 <small>ч</small> 42 <small>м</small></div><div class="when" id="previewBed">Сон в 23:00</div></div><div class="water"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"/></svg> Вода через 30 мин</div></div>
 </div>
 <form class="reveal delay" id="settings" onsubmit="return false"><h3>Настрой свой режим</h3><div class="form-grid"><div class="field"><label for="wake">Подъём</label><select id="wake" name="wake"></select></div><div class="field"><label for="bed">Сон</label><select id="bed" name="bed"></select></div></div>
 <div class="field"><label for="water">Напоминание о воде</label><select id="water" name="water"></select></div><div class="duration"><span>Запланированное время сна</span><strong id="duration" aria-live="polite">8 ч</strong></div><p id="warning" class="warning" hidden></p>
-<a class="cta primary" id="downloadApp" href="Dayloop.pkg" download="Sli.pkg">Скачать для macOS</a>
-<a class="cta secondary" id="apply" href="sli://configure?wake=420&amp;bed=1380&amp;water=60">Передать настройки в сли</a>
-<p class="fine">Установщик помещает сли в «Программы». Открой приложение, затем передай настройки. Их можно изменить в любой момент. Размер 156–248 pt, автозапуск настраивается в виджете. macOS 14+ · Apple Silicon · 2.4 · 1,9 МБ. Установщик пока не подписан Developer ID и не нотариализован Apple. <a href="Dayloop.zip" download="Sli.zip">Скачать ZIP вместо установщика</a>.</p><p class="fine"><strong>Windows · 0.1 Alpha (x64)</strong><br>Экспериментальная сборка: скомпилирована, но не тестировалась на Windows. Портативный ZIP, EXE не подписан. <a href="https://github.com/brshoulab/dayloop/releases/download/windows-v0.1-alpha/Sli-Windows-0.1-UNTESTED-x64.zip"><strong>Скачать Windows Alpha (ZIP)</strong></a> · <a href="Sli-Windows-source.zip" download>Исходники</a>.</p></form></div>
+<div class="platform-downloads"><a class="cta primary" id="downloadApp" href="Dayloop.pkg" download="Sli.pkg">Скачать для macOS</a>
+<a class="cta primary" id="downloadWindows" href="https://github.com/brshoulab/dayloop/releases/download/windows-v0.1-alpha/Sli-Windows-0.1-UNTESTED-x64.zip">Скачать для Windows <small>Alpha</small></a></div>
+<a class="cta secondary" id="apply" href="sli://configure?wake=420&amp;bed=1380&amp;water=60">Передать настройки в сли (macOS)</a>
+<p class="fine">Установщик помещает сли в «Программы». Открой приложение, затем передай настройки. Их можно изменить в любой момент. Размер 156–248 pt, автозапуск настраивается в виджете. macOS 14+ · Apple Silicon · 2.4 · 1,9 МБ. Установщик пока не подписан Developer ID и не нотариализован Apple. <a href="Dayloop.zip" download="Sli.zip">Скачать ZIP вместо установщика</a>.</p><p class="fine"><strong>Windows 10/11 · 0.1 Alpha (x64) · 184 КБ</strong><br>Экспериментальная сборка: скомпилирована, но не тестировалась на Windows. Портативный ZIP, EXE не подписан. Передача настроек с сайта пока только для macOS. <a href="Sli-Windows-source.zip" download>Исходники</a>.</p></form></div>
 </section>
 <section class="section author" id="why">
 <div class="inner"><h2 class="reveal">Почему это существует?</h2>
