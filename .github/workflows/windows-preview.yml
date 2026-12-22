@@ -1,6 +1,12 @@
 name: Build Windows preview (untested)
 on:
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the Windows 0.1 Alpha prerelease
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -39,3 +45,38 @@ jobs:
           name: Sli-Windows-0.1-UNTESTED-x64
           path: build/Sli-Windows/dist/
           if-no-files-found: error
+  publish:
+    if: ${{ inputs.publish && github.ref == 'refs/heads/main' }}
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: Sli-Windows-0.1-UNTESTED-x64
+          path: preview
+      - name: Validate archive inputs and package
+        run: |
+          test -s preview/Sli.exe
+          test -s preview/Onest.ttf
+          test -s preview/Onest-OFL.txt
+          test -s preview/README-UNTESTED.txt
+          file preview/Sli.exe | grep -q 'PE32+'
+          (cd preview && zip ../Sli-Windows-0.1-UNTESTED-x64.zip Sli.exe Onest.ttf Onest-OFL.txt README-UNTESTED.txt)
+          sha256sum Sli-Windows-0.1-UNTESTED-x64.zip > SHA256.txt
+      - name: Publish explicitly marked prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > RELEASE-NOTES.md <<'EOF'
+          **Экспериментальная версия Windows 0.1 Alpha — не проверялась на Windows.**
+
+          Windows 10/11 x64, portable ZIP. Приложение успешно скомпилировано, но не запускалось и не проходило пользовательские тесты. EXE не подписан. Возможны ошибки; не полагайтесь на этот прототип как на надёжное напоминание.
+
+          Распакуйте весь ZIP в одну папку; главное приложение — Sli.exe. Меню открывается правой кнопкой мыши на карточке или значке в трее. Редактирование расписания, интеграция с сайтом, установщик и проверка поведения окон и уведомлений пока не завершены.
+
+          Версия macOS 2.4 не изменена. Исходный код доступен в репозитории.
+          EOF
+          gh release create windows-v0.1-alpha Sli-Windows-0.1-UNTESTED-x64.zip SHA256.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "сли. Windows 0.1 Alpha — UNTESTED" --notes-file RELEASE-NOTES.md --prerelease --latest=false
